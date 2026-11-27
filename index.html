@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>shortsfactory</title>
+<style>
+ :root{--ink:#16161a;--mut:#5c5c66;--acc:#8b1e1e;--bg:#faf9f7;--line:#e4e1dc}
+ @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ece9e4;--mut:#9a958d;--acc:#d98a8a;--bg:#15141a;--line:#2e2c34}}
+ :root[data-theme=dark]{--ink:#ece9e4;--mut:#9a958d;--acc:#d98a8a;--bg:#15141a;--line:#2e2c34}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 ui-serif,Georgia,serif;padding:0 16px}
+ main{max-width:40rem;margin:0 auto;padding:4rem 0 6rem}
+ h1{font-size:2rem;margin:0 0 .25rem;letter-spacing:-.02em}
+ .sub{color:var(--mut);margin:0 0 2.5rem;font-style:italic}
+ h2{font-size:1.05rem;margin:2.5rem 0 .6rem;text-transform:uppercase;letter-spacing:.09em;font-family:ui-sans-serif,system-ui,sans-serif}
+ a{color:var(--acc)} hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0}
+ footer{color:var(--mut);font-size:.875rem}
+</style></head><body><main>
+<h1>shortsfactory</h1>
+<p class="sub">A personal pipeline for making and publishing short animated films.</p>
+<p>shortsfactory is a single-user tool. It writes a script, synthesises narration,
+renders animation, masters the audio, and uploads the finished film to its
+owner's own YouTube channel.</p>
+<h2>What it connects to</h2>
+<p>It uses the YouTube Data API to upload videos to, and manage metadata on, the
+channel belonging to the one account that authorises it. It does not act on any
+other account, and it has no users other than its owner.</p>
+<hr>
+<footer><p><a href="./privacy.html">Privacy policy</a> &middot;
+  Contact: <a href="mailto:postingonlygood@gmail.com">postingonlygood@gmail.com</a></p></footer>
+</main></body></html>
